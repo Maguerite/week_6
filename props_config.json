@@ -1,0 +1,33 @@
+{
+  "props": [
+    {
+      "type": "slow_ball",
+      "name": "减速道具",
+      "duration": 5.0,
+      "ball_speed_scale": 0.6,
+      "color": [0, 180, 255, 255],
+      "description": "小球减速5秒"
+    },
+    {
+      "type": "enlarge_paddle",
+      "name": "加长挡板",
+      "duration": -1.0,
+      "paddle_width_add": 22.0,
+      "color": [255, 200, 0, 255],
+      "description": "永久加长挡板"
+    },
+    {
+      "type": "multi_ball",
+      "name": "多重小球",
+      "duration": 0.0,
+      "extra_balls": 2,
+      "color": [255, 80, 120, 255],
+      "description": "生成额外两个小球"
+    }
+  ],
+  "system": {
+    "spawn_interval": 8.0,
+    "drop_speed": 120.0,
+    "prop_size": 25.0
+  }
+}
