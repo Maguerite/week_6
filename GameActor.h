@@ -16,6 +16,7 @@ private:
     int score;
     bool isBoardLong;
 
+    
     // 减速计时
     bool isBallSlow;
     float slowTimer;
